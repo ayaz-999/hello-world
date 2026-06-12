@@ -2,4 +2,113 @@
 <a routerLink="/home">Home</a> <br>
 <a routerLink="/about">About</a> <br>
 <a routerLink="/contact">Contact</a> <br>
-git<router-outlet></router-outlet>
+<router-outlet></router-outlet>
+<button (click)="onClick()">click me</button>
+
+<input type="text" placeholder="Enter text here..." /> <br>
+<input type="checkbox" name="agree" /> <br>
+<label for="agree">I agree to the terms and conditions</label> <br>
+<input type="password" placeholder="Enter your password" required /> <br>
+<input type="email" placeholder="Enter your email" required /> <br>
+<input type="number" placeholder="Enter your number" /> <br>
+<label> \
+    Apple
+</label>
+<input type="date" placeholder="Enter date" />
+<br>
+<input type="file" required value /> <br>
+<input type="radio" value="male">
+<br>
+<input type="radio" id="html" name="fav_language" value="HTML">
+<label for="html">HTML</label><br>
+<input type="radio" id="css" name="fav_language" value="CSS">
+<label for="css">CSS</label><br>
+<input type="submit" name="ayaz" /> <br>
+<input type="number" min="10" placeholder=" starts from 10">
+<br>
+<input type="number" max="20" placeholder="Ends at 20"> <br>
+<input type="submit" disabled /> <br>
+<input type="number" placeholder="Enter mobile number" value="+91" /> <br>
+
+<br>
+<button>save</button>
+<button>disable</button>
+<button>reset</button>
+<button>submit</button>
+<br>
+<label for="cars">Choose a car:</label>
+<select id="cars" name="cars" size="4" multiple>
+    <option value="volvo">Volvo</option>
+    <option value="saab">Saab</option>
+    <option value="fiat">Fiat</option>
+    <option value="audi">Audi</option>
+</select>
+
+<br>
+<textarea rows="5"></textarea>
+<br>
+<textarea cols="30"></textarea>
+<br>
+<label for="email">
+    Email
+</label>
+<br>
+<a href="https:// google.com" target="_blank" rel="noopener noreferrer" title="Search Engine" placeholder="google">
+</a>
+<br>
+
+<img src="https://images.hgmsites.net/hug/autonomous-toyota-supra-drift-car_100827597_h.jpg" title="my car" width="1620"
+    height="1034" alt="toyota supra image">
+<br>
+<br>
+<form action="/submit" method="post">
+    <label>Name:</label>
+    <input type="text" name="name">
+
+    <button type="submit">Submit</button>
+</form>
+
+<form action="form submitted sucessfully" method="post" autocomplete="on">
+
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="username" placeholder="Enter your name" required>
+
+    <br>
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+    <br>
+
+    <label for="password">Password:</label>
+    <input type="password" id="password" name="password" required>
+
+    <br><br>
+
+    <button type="submit">
+        Register
+    </button>
+
+</form>
+<br>
+<table>
+    <tr>
+        <th>Company</th>
+        <th>Contact</th>
+        <th>Country</th>
+    </tr>
+    <tr>
+        <td>Alfreds Futterkiste</td>
+        <td>Maria Anders</td>
+        <td>Germany</td>
+    </tr>
+    <tr>
+        <td>Centro comercial Moctezuma</td>
+        <td>Francisco Chang</td>
+        <td>Mexico</td>
+    </tr>
+</table>
+<br>
+<h2>Relative URLs</h2>
+<p><a href="html_images.asp">HTML Images</a></p>
+<p><a href="/css/default.asp">CSS Tutorial</a></p>

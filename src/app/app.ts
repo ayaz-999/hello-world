@@ -4,9 +4,19 @@ import { RouterLink, RouterOutlet } from '@angular/router';
 @Component({
   selector: 'app-root',
   imports: [RouterOutlet, RouterLink,],
-    templateUrl: './app.html',
+  templateUrl: './app.html',
   styleUrl: './app.css'
 })
 export class App {
   protected readonly title = signal('hello-world');
+
+  onClick() { 
+    alert('Hello World!');
+  }
 }
+
+
+
+
+
+
